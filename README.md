@@ -139,7 +139,7 @@ PhonePe-Payment-Insights/
 
 ## Author
 
-**Sandhya Mahendra Maurya**
+**Sandhya Mahendra Mourya**
 
 B.Sc. Information Technology (2026)
 
@@ -147,4 +147,4 @@ Data Analyst | Power BI | SQL | Python | Advanced Excel
 
 GitHub: https://github.com/sandhyamaurya26
 
-LinkedIn: *Add your LinkedIn profile link here*
+LinkedIn: https://www.linkedin.com/in/sandhya-mourya-a92475286/
