@@ -10,7 +10,7 @@ This project demonstrates data modeling, DAX calculations, and interactive dashb
 
 ## Dashboard Preview
 
-![Dashboard Preview](Dashboard.png)
+![Dashboard Preview](phonepe_dashboard.png)
 
 ---
 
